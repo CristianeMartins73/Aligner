@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RC360° Aligner Studio — Roadmap</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #EAE5DB;
+    --surface: #FFFFFF;
+    --primary: #C8A96E;
+    --primary-dark: #1A1208;
+    --primary-light: #EFE7D7;
+    --accent: #D4735A;
+    --text: #1A1208;
+    --text-muted: #8A7B62;
+    --border: #DBD1BE;
+    --success: #5F7A55;
+    --warning: #C8893E;
+    --danger: #BF4A2E;
+    --shadow-sm: 0 1px 2px rgba(26,18,8,0.05);
+    --shadow: 0 2px 10px rgba(26,18,8,0.08);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    background: var(--bg); color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; letter-spacing: -0.01em; }
+  a { color: var(--primary-dark); text-decoration: none; border-bottom: 1px solid var(--primary); }
+
+  header.brand {
+    background: linear-gradient(180deg, var(--primary-dark) 0%, #2a1f12 100%);
+    color: var(--bg); padding: 1.6rem 2rem 1.4rem;
+    border-bottom: 3px solid var(--primary);
+  }
+  header.brand .wrap { max-width: 1080px; margin: 0 auto; }
+  header.brand .label { font-size: 0.74rem; color: var(--primary); letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 0.3rem; font-weight: 600; }
+  header.brand h1 { color: var(--bg); font-size: clamp(1.8rem, 4vw, 2.4rem); margin: 0; }
+  header.brand h1 .accent { color: var(--primary); font-style: italic; }
+  header.brand .tagline { color: rgba(234,229,219,0.75); font-style: italic; margin-top: 0.6rem; font-family: 'Playfair Display', serif; }
+
+  main { max-width: 1080px; margin: 0 auto; padding: 2rem 2rem 4rem; }
+
+  .intro {
+    background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--primary);
+    padding: 1.4rem 1.6rem; border-radius: 10px; margin-bottom: 2.5rem;
+  }
+  .intro h2 { margin: 0 0 0.6rem; color: var(--primary-dark); font-size: 1.35rem; }
+  .intro p { margin: 0.4rem 0; color: var(--text); }
+
+  /* DIAGRAMA MACRO */
+  .macro {
+    background: var(--surface); border-radius: 12px; padding: 1.6rem 1.8rem;
+    margin-bottom: 2.5rem; box-shadow: var(--shadow); border: 1px solid var(--border);
+  }
+  .macro h2 { margin: 0 0 1.2rem; color: var(--primary-dark); font-size: 1.5rem; }
+  .flow-grid {
+    display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 1rem;
+    align-items: stretch;
+  }
+  .flow-block {
+    background: var(--primary-light); border: 1px solid var(--primary);
+    border-radius: 10px; padding: 1rem 1.1rem;
+  }
+  .flow-block h3 {
+    font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em;
+    color: var(--primary-dark); margin: 0 0 0.6rem;
+    font-family: 'DM Sans', sans-serif; font-weight: 700;
+  }
+  .flow-block ul { margin: 0; padding-left: 1.1rem; font-size: 0.86rem; }
+  .flow-block li { margin: 0.18rem 0; color: var(--text); }
+  .flow-arrow {
+    display: flex; align-items: center; justify-content: center;
+    color: var(--primary); font-size: 1.6rem; font-weight: 700;
+  }
+  .flow-block.synth {
+    background: var(--primary-dark); border-color: var(--primary-dark); color: var(--bg);
+  }
+  .flow-block.synth h3 { color: var(--primary); }
+  .flow-block.synth li { color: var(--bg); }
+
+  /* FASES */
+  .phases h2 {
+    color: var(--primary-dark); font-size: 1.6rem; margin: 0 0 0.4rem;
+  }
+  .phases .sub { color: var(--text-muted); margin: 0 0 1.5rem; font-style: italic; }
+
+  .phase {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 1.2rem 1.4rem;
+    margin-bottom: 1.1rem; box-shadow: var(--shadow-sm);
+    display: grid; grid-template-columns: 60px 1fr; gap: 1.1rem;
+    position: relative; overflow: hidden;
+  }
+  .phase::before {
+    content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px;
+    background: var(--border);
+  }
+  .phase.done::before { background: var(--success); }
+  .phase.current::before { background: var(--primary); }
+  .phase.next::before { background: var(--accent); }
+  .phase-num {
+    font-family: 'Playfair Display', serif; font-size: 2.4rem;
+    color: var(--primary); font-weight: 500; line-height: 1;
+    text-align: center;
+  }
+  .phase.done .phase-num { color: var(--success); }
+  .phase-body h3 {
+    margin: 0 0 0.3rem; font-size: 1.2rem; color: var(--primary-dark);
+    display: flex; align-items: center; gap: 0.6rem;
+  }
+  .phase-body .tag {
+    font-size: 0.68rem; padding: 0.2rem 0.6rem; border-radius: 999px;
+    text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600;
+  }
+  .tag-done { background: rgba(95,122,85,0.15); color: var(--success); }
+  .tag-current { background: var(--primary-light); color: var(--primary-dark); border: 1px solid var(--primary); }
+  .tag-next { background: rgba(212,115,90,0.15); color: var(--accent); }
+  .tag-later { background: var(--bg); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-limit { background: rgba(191,74,46,0.12); color: var(--danger); }
+
+  .phase-body .what { color: var(--text); margin: 0.4rem 0 0.6rem; }
+  .phase-body .steps {
+    background: var(--bg); border-radius: 6px; padding: 0.7rem 1rem;
+    font-size: 0.88rem;
+  }
+  .phase-body .steps ol { margin: 0; padding-left: 1.2rem; }
+  .phase-body .steps li { margin: 0.2rem 0; }
+  .phase-body .deps {
+    font-size: 0.78rem; color: var(--text-muted); margin-top: 0.55rem;
+    font-style: italic;
+  }
+
+  /* LIMITAÇÕES */
+  .limits {
+    background: rgba(191,74,46,0.06); border: 1px solid var(--danger);
+    border-radius: 12px; padding: 1.4rem 1.6rem; margin: 2.5rem 0;
+  }
+  .limits h2 { color: var(--danger); margin: 0 0 0.7rem; font-size: 1.35rem; }
+  .limits p { margin: 0.5rem 0; }
+  .limits .opt {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 6px; padding: 0.8rem 1rem; margin: 0.5rem 0;
+  }
+  .limits .opt strong { color: var(--primary-dark); }
+
+  /* DECISÕES */
+  .decisions {
+    background: var(--primary-light); border: 1px solid var(--primary);
+    border-radius: 12px; padding: 1.4rem 1.6rem; margin-top: 2rem;
+  }
+  .decisions h2 { color: var(--primary-dark); margin: 0 0 0.8rem; font-size: 1.35rem; }
+  .decisions ol { padding-left: 1.2rem; margin: 0; }
+  .decisions li { margin: 0.45rem 0; }
+
+  footer.foot {
+    text-align: center; padding: 2rem 1rem 1rem;
+    color: var(--text-muted); font-size: 0.85rem;
+  }
+  footer.foot em { color: var(--primary); }
+
+  @media (max-width: 760px) {
+    .flow-grid { grid-template-columns: 1fr; }
+    .flow-arrow { transform: rotate(90deg); padding: 0.4rem 0; }
+    .phase { grid-template-columns: 1fr; }
+    .phase-num { text-align: left; font-size: 2rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="brand">
+  <div class="wrap">
+    <div class="label">Roadmap · Plano de Desenvolvimento</div>
+    <h1>RC360<span class="accent">°</span> Aligner Studio</h1>
+    <div class="tagline">Do paciente entrar pela porta até à IA sugerir o protocolo.</div>
+  </div>
+</header>
+
+<main>
+
+  <section class="intro">
+    <h2>Para quê este documento</h2>
+    <p>Documento de referência do desenvolvimento do RC360° Aligner Studio. Aqui está o <strong>macro completo</strong> (o que vai entrar, o que vai sair) e as <strong>10 fases sequenciais</strong> que vamos construir, uma de cada vez, até chegarmos à IA que lê o caso inteiro e sugere o protocolo.</p>
+    <p style="margin-top:0.7rem;"><strong>Princípio orientador</strong> (Cristiane): <em>"Clareza acima de densidade. Uma coisa de cada vez. Faseado."</em></p>
+  </section>
+
+  <!-- DIAGRAMA MACRO -->
+  <section class="macro">
+    <h2>🗺️ Macro do sistema completo</h2>
+    <div class="flow-grid">
+      <div class="flow-block">
+        <h3>Entradas (paciente)</h3>
+        <ul>
+          <li>Anamnese RC360°</li>
+          <li>Fotografias intra/extra-orais</li>
+          <li>Fotografias posturais</li>
+          <li>Modelos digitais (STL)</li>
+          <li>Ortopantomografia</li>
+          <li>Telerradiografia + cefalometria</li>
+          <li>CBCT (relatório)</li>
+        </ul>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-block">
+        <h3>Análise (3 níveis)</h3>
+        <ul>
+          <li>Manual (você regista)</li>
+          <li>Estruturada (campos+cálculos)</li>
+          <li>IA (lê imagens, sugere)</li>
+        </ul>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-block synth">
+        <h3>Síntese (saídas)</h3>
+        <ul>
+          <li>Diagnóstico 3 esferas + Angle</li>
+          <li>Plano de tratamento</li>
+          <li>Protocolos sugeridos (top 5)</li>
+          <li>Briefing iOrtho Angel</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FASES -->
+  <section class="phases">
+    <h2>🎯 As 11 fases sequenciais</h2>
+    <p class="sub">Cada fase entrega algo concreto. Validamos consigo no fim de cada uma antes de passar à seguinte.</p>
+
+    <!-- FASE 0 -->
+    <div class="phase done">
+      <div class="phase-num">0</div>
+      <div class="phase-body">
+        <h3>O ponto de partida <span class="tag tag-done">Concluído</span></h3>
+        <p class="what">v0.4 atual — Biblioteca com 80 protocolos · 6 dimensões clínicas · sistema ★ Destaque/Arquivo · editor de tags · notas pessoais.</p>
+      </div>
+    </div>
+
+    <!-- FASE 1 -->
+    <div class="phase current">
+      <div class="phase-num">1</div>
+      <div class="phase-body">
+        <h3>Ficha de Caso Clínico refinada <span class="tag tag-current">Próxima</span></h3>
+        <p class="what">Redesenhar a ficha para ficar tão bonita quanto a Biblioteca. Estrutura mantida (já é boa), só design.</p>
+        <div class="steps">
+          <ol>
+            <li>Identificação do paciente (código anónimo, idade, género, queixa)</li>
+            <li>Anamnese RC360° estruturada (respiração, postura, ATM, hábitos, sono)</li>
+            <li>Esferas Estática · Dinâmica · Morfo-funcional</li>
+            <li>Layout limpo, fluxo guiado, secções colapsáveis</li>
+          </ol>
+        </div>
+        <div class="deps">Sem dependências. Podemos começar quando quiser.</div>
+      </div>
+    </div>
+
+    <!-- FASE 2 -->
+    <div class="phase next">
+      <div class="phase-num">2</div>
+      <div class="phase-body">
+        <h3>Sistema de Anexos (fotografias + ficheiros) <span class="tag tag-next">A seguir</span></h3>
+        <p class="what">Conseguir anexar TODAS as imagens e ficheiros do caso a cada ficha.</p>
+        <div class="steps">
+          <ol>
+            <li>Upload de imagens JPG/PNG (intra-oral, extra-oral, postural)</li>
+            <li>Anexar PDF de relatórios (CBCT, laboratoriais)</li>
+            <li>Galeria visual organizada por tipo</li>
+            <li>Storage no browser via IndexedDB (suporta imagens grandes)</li>
+          </ol>
+        </div>
+        <div class="deps">Depende da Fase 1 (ter a ficha refinada).</div>
+      </div>
+    </div>
+
+    <!-- FASE 3 -->
+    <div class="phase next">
+      <div class="phase-num">3</div>
+      <div class="phase-body">
+        <h3>Análise da Ortopantomografia <span class="tag tag-next">A seguir</span></h3>
+        <p class="what">Registo estruturado dos achados da ortopantomografia — fundamental antes de mover dentes com alinhadores.</p>
+        <div class="steps">
+          <ol>
+            <li>Presença e numeração de dentes (decíduos/permanentes); ausências e supranumerários</li>
+            <li>Terceiros molares (8s): presença · posição · risco eruptivo · necessidade de extração</li>
+            <li>Reabsorções radiculares (alerta importante antes de movimentação ortodôntica)</li>
+            <li>Lesões periapicais, quistos, achados patológicos</li>
+            <li>Anatomia ATM (côndilos, ramos, simetria mandibular)</li>
+            <li>Trajetos eruptivos atípicos, dentes inclusos, transposições</li>
+            <li>Anatomia óssea: nervo dentário inferior, seios maxilares, fossas nasais</li>
+            <li>Espaço retromolar disponível</li>
+          </ol>
+        </div>
+        <div class="deps">Depende da Fase 2 (sistema de anexos para guardar a imagem da horto).</div>
+      </div>
+    </div>
+
+    <!-- FASE 4 -->    <div class="phase next">
+      <div class="phase-num">4</div>
+      <div class="phase-body">
+        <h3>Análise cefalométrica (telerradiografia + traçado) <span class="tag tag-next">A seguir</span></h3>
+        <p class="what">Inputs numéricos para os valores cefalométricos. Cálculos automáticos das relações e classificações.</p>
+        <div class="steps">
+          <ol>
+            <li>Campos numéricos: SNA, SNB, ANB, FMA, Wits, IMPA, U1-NA, U1-SN, ANS-Me, S-Go, etc.</li>
+            <li>Cálculos automáticos: ANB calculado, ratio facial (Jarabak), discrepância máxilo-mandibular</li>
+            <li>Classificação automática: Angle (I/II/III) por ANB, padrão facial (dolico/meso/braqui) por FMA</li>
+            <li>Avisos: ex. "FMA = 36° → padrão dolicofacial — considerar protocolo intrusivo"</li>
+          </ol>
+        </div>
+        <div class="deps">Depende da Fase 1.</div>
+      </div>
+    </div>
+
+    <!-- FASE 5 -->
+    <div class="phase later">
+      <div class="phase-num">5</div>
+      <div class="phase-body">
+        <h3>Análise dos Modelos (STL) <span class="tag tag-later">Depois</span></h3>
+        <p class="what">Registo das medições dos modelos de estudo digitais.</p>
+        <div class="steps">
+          <ol>
+            <li>Anexar STL ao caso (sem viewer 3D na v1 — só registo)</li>
+            <li>Campos: apinhamento (Little), discrepância de Bolton, sobressaliência (overjet), sobremordida (overbite), curva de Spee, transversal molar</li>
+            <li>Tabela comparativa início/final (para evolução)</li>
+            <li><em>Visualizador 3D opcional — fase futura, exige Three.js</em></li>
+          </ol>
+        </div>
+        <div class="deps">Depende da Fase 2 (sistema de anexos).</div>
+      </div>
+    </div>
+
+    <!-- FASE 6 -->
+    <div class="phase later">
+      <div class="phase-num">6</div>
+      <div class="phase-body">
+        <h3>Avaliação Postural + Funções RC360° <span class="tag tag-later">Depois</span></h3>
+        <p class="what">Registo estruturado da postura, ATM, mastigação, respiração — o foco RC360° que diferencia.</p>
+        <div class="steps">
+          <ol>
+            <li>Avaliação postural: Rocabado, plano cervical, eixo axial, teste inclinação anterior</li>
+            <li>Mastigação: AFMP, ângulo Gysi, padrão unilateral?</li>
+            <li>Respiração: nasal/oral/mista, selagem labial, dilatadores</li>
+            <li>Postura lingual: TongueGuide/TongueGrip indicado?</li>
+          </ol>
+        </div>
+        <div class="deps">Depende da Fase 1.</div>
+      </div>
+    </div>
+
+    <!-- FASE 7 -->
+    <div class="phase later">
+      <div class="phase-num">7</div>
+      <div class="phase-body">
+        <h3>Sugestão de Protocolos por Regras <span class="tag tag-later">Depois</span></h3>
+        <p class="what">A partir do diagnóstico → motor cruza com as tags clínicas dos 80 protocolos → mostra os top 5 mais adequados.</p>
+        <div class="steps">
+          <ol>
+            <li>Algoritmo lê o diagnóstico do caso (Angle, vertical, transversal, facial...)</li>
+            <li>Filtra protocolos com tags coincidentes</li>
+            <li>Ordena por relevância (mais tags coincidentes + featured + autor Susana Palma)</li>
+            <li>Mostra top 5 — você confirma um, ou rejeita e revê</li>
+          </ol>
+        </div>
+        <div class="deps">Depende das Fases 1+3+5 (ter o diagnóstico estruturado).</div>
+      </div>
+    </div>
+
+    <!-- FASE 8 -->
+    <div class="phase later">
+      <div class="phase-num">8</div>
+      <div class="phase-body">
+        <h3>Gerador Briefing iOrtho Angel <span class="tag tag-later">Depois</span></h3>
+        <p class="what">A partir do diagnóstico + protocolo escolhido → gera o texto formatado para a Angel iOrtho. Copiar &amp; colar no portal.</p>
+        <div class="steps">
+          <ol>
+            <li>Template oficial Angel iOrtho com todos os campos da prescrição</li>
+            <li>Preenchimento automático a partir do caso</li>
+            <li>Botão "Copiar tudo" → cola no portal Angel</li>
+            <li>Versão para imprimir (PDF via window.print)</li>
+          </ol>
+        </div>
+        <div class="deps">Depende da Fase 6 (protocolo selecionado).</div>
+      </div>
+    </div>
+
+    <!-- FASE 9 -->
+    <div class="phase later">
+      <div class="phase-num">9</div>
+      <div class="phase-body">
+        <h3>IA Vision — análise de fotografias <span class="tag tag-limit">Híbrido</span></h3>
+        <p class="what">IA Claude lê uma fotografia e descreve o que vê (sobremordida, cruzada, padrão facial). VER LIMITAÇÕES TÉCNICAS abaixo.</p>
+        <div class="steps">
+          <ol>
+            <li>Fase inicial: você partilha a foto neste chat → eu (Claude) analiso → você cola o achado na app</li>
+            <li>Fase futura: integração via API (precisa de servidor próprio)</li>
+          </ol>
+        </div>
+        <div class="deps">Depende da Fase 2. Inicialmente via este chat (Cowork).</div>
+      </div>
+    </div>
+
+    <!-- FASE 10 -->
+    <div class="phase later">
+      <div class="phase-num">10</div>
+      <div class="phase-body">
+        <h3>IA Cefalometria <span class="tag tag-limit">Limitação técnica</span></h3>
+        <p class="what">Cefalometria automatizada a partir da telerradiografia.</p>
+        <div class="steps">
+          <ol>
+            <li>Soluções existentes no mercado: WebCeph, CephX, AudaxCeph (são pagas)</li>
+            <li>Recomendação: você usa o software dedicado para o traçado, regista os valores na app (Fase 3)</li>
+            <li>Não cabe no HTML local — requer modelos de IA específicos treinados</li>
+          </ol>
+        </div>
+        <div class="deps">Não vai ser feita no Studio. Recomendação: integrar com ferramenta externa.</div>
+      </div>
+    </div>
+
+    <!-- FASE 11 -->
+    <div class="phase later">
+      <div class="phase-num">11</div>
+      <div class="phase-body">
+        <h3>IA Oráculo Clínico <span class="tag tag-limit">Híbrido</span></h3>
+        <p class="what">O grande objetivo: recebe um caso completo → lê tudo (anamnese + exames + medidas) → propõe diagnóstico + protocolos com justificação.</p>
+        <div class="steps">
+          <ol>
+            <li><strong>Versão 1 (já possível agora)</strong>: você exporta o caso JSON → cola neste chat → eu analiso, comparo com a biblioteca dela, devolvo sugestão. <em>Híbrido humano-IA.</em></li>
+            <li><strong>Versão 2 (precisa servidor)</strong>: botão "Pedir opinião da IA" dentro da app → endpoint próprio → resposta automatizada</li>
+            <li><strong>Versão 3 (futuro)</strong>: IA fine-tuned com a sua biblioteca completa (precisa volume de casos + investimento)</li>
+          </ol>
+        </div>
+        <div class="deps">Depende de Fases 1 a 6.</div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- LIMITAÇÕES -->
+  <section class="limits">
+    <h2>⚠️ Limitações técnicas — para ser honesta consigo</h2>
+    <p>A app é um <strong>HTML local</strong>. Isto tem vantagens (offline, gratuito, sem servidor) mas tem limites para IA e ficheiros pesados:</p>
+
+    <div class="opt">
+      <strong>IA não corre dentro do HTML local.</strong> Para a IA "ler imagens" e "sugerir protocolos automaticamente", as opções são:
+      <ul>
+        <li><strong>Solução A — Híbrido com este chat (Cowork)</strong> 🟢 Possível agora, gratuito. Você usa a app normalmente; quando quer opinião da IA, vem aqui, partilha o caso, eu respondo.</li>
+        <li><strong>Solução B — Servidor próprio + API Claude</strong> 🟡 Possível, exige Supabase/Vercel + chave API paga (cêntimos por chamada). Trabalho de uns dias.</li>
+        <li><strong>Solução C — IA local no browser (WebGPU)</strong> 🔴 Tecnologia ainda imatura em 2026. Não recomendado já.</li>
+      </ul>
+    </div>
+
+    <div class="opt">
+      <strong>STL viewer (modelos 3D) e CBCT (DICOM)</strong> são pesados e técnicos. Recomendação: você usa software dedicado (3Shape, Blue Sky Plan, OsiriX) e <strong>regista os achados</strong> na app, em vez de tentar visualizar 3D dentro do HTML.
+    </div>
+
+    <div class="opt">
+      <strong>Cefalometria automatizada</strong> — não cabe no HTML. Use ferramenta externa (WebCeph, CephX) e <strong>regista os valores</strong> na app (Fase 3).
+    </div>
+  </section>
+
+  <!-- DECISÕES -->
+  <section class="decisions">
+    <h2>🎯 Decisões pendentes consigo (para arrancar Fase 1)</h2>
+    <ol>
+      <li>Confirma que o macro acima reflete a sua visão?</li>
+      <li>Concorda com a ordem das fases (1 a 7 dentro do Studio + 8/10 híbrido via Cowork)?</li>
+      <li>Para a IA inicial, fica bem com a Solução A (Cowork chat) até decidirmos investir em servidor próprio?</li>
+      <li>Arrancamos a Fase 1 (redesign da Ficha de Caso) já hoje, ou prefere absorver isto primeiro?</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <em>Documento vivo · revisto a cada fase concluída</em><br>
+  RC360° Aligner Studio · Dra. Cristiane Martins
+</footer>
+
+</body>
+</html>

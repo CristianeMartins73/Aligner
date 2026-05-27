@@ -1,0 +1,74 @@
+[
+  {
+    "id": "a1",
+    "name": "Susana Palma",
+    "title": "Ortodontista — Ciudad Real, Espanha",
+    "bio": "Especialista internacional em ortodontia com alinhadores. Conferencista actual da Angel Aligner EMEA e China. Provedora APEX (Top 1%) Invisalign anteriormente. Membro do SAB da Angel Aligner. Autora de \"Biomechanics with Aligners\" (2024) e coautora de \"Aligners Technique in Orthodontics\" (2021)."
+  },
+  {
+    "id": "a2",
+    "name": "Cristiane Martins",
+    "title": "Médica Dentista — Portugal",
+    "bio": "Adaptações e protocolos próprios derivados da formação com Dra. Susana Palma, terapias miofuncionais e abordagem RNO multi-autor."
+  },
+  {
+    "id": "a3",
+    "name": "Pedro Planas",
+    "title": "Pioneiro da Reabilitação Neuro-Oclusal",
+    "bio": "Autor das Leis de Planas — fundamento teórico da RNO moderna. AFMP, equilíbrio dinâmico, lei da mínima dimensão vertical."
+  },
+  {
+    "id": "a4",
+    "name": "Emilio López",
+    "title": "Especialista em terapia miofuncional",
+    "bio": "Desenvolveu os dilatadores nasais em silicone e equilibradores funcionais largamente utilizados na RNO pediátrica."
+  },
+  {
+    "id": "a5",
+    "name": "Angelo Confaloni",
+    "title": "Autor italiano — RNO e ortopedia funcional",
+    "bio": "Co-autor (com Le Dan Hello Confaloni) de livros de referência em RNO. Detalha alterações estruturais e funcionais no lado de trabalho da mastigação unilateral."
+  },
+  {
+    "id": "a6",
+    "name": "Rocabado",
+    "title": "Cefalometria cráneo-cervical-mandibular",
+    "bio": "Desenvolveu a análise da relação biomecânica entre crânio, cadeia cervical, hioides e mandíbula. Triângulo de Rocabado, peso da cabeça em postura anormal."
+  },
+  {
+    "id": "a7",
+    "name": "Reynon",
+    "title": "Ortodontista francês — Tip-Edge",
+    "bio": "Desenvolveu o conceito de \"self-organization mode\" da oclusão. Autor crítico do \"grande erro do Dr. Ma Navara\". Trabalha em duas fases obrigatórias."
+  },
+  {
+    "id": "a8",
+    "name": "Maristani",
+    "title": "Ortodontista — Pistas de composito",
+    "bio": "Autor das pistas de composito usadas em RNO pediátrica para correção de mordida cruzada em dentição temporária."
+  },
+  {
+    "id": "a9",
+    "name": "Fernando Morcillo",
+    "title": "Osteopata — Posturologia",
+    "bio": "Osteopata, formador de cursos de posturologia frequentados pela Dra. Palma. Produziu o vídeo educativo sobre compensações posturais em respiração oral."
+  },
+  {
+    "id": "a10",
+    "name": "Olmos",
+    "title": "Artigo 2007 — Postura e Oclusão",
+    "bio": "Autor de artigo de 2007 que demonstra a interrelação entre alteração da posição tridimensional da mandíbula e equilíbrio postural — base científica do protocolo postural integral."
+  },
+  {
+    "id": "a11",
+    "name": "Evidência Científica",
+    "title": "Protocolos baseados em evidência — alinhadores",
+    "bio": "Sínteses de protocolos de tratamento com alinhadores transparentes, compiladas a partir de revisões sistemáticas, meta-análises e estudos clínicos indexados no PubMed (2018-2026). Cobrem correção sagital (Classe II e III), transversal e vertical, mecânica dos alinhadores (attachments, IPR, elásticos) e casos em crescimento. Cada protocolo indica o nível de evidência e os PMID das fontes."
+  },
+  {
+    "id": "a12",
+    "name": "Sandra Tai",
+    "title": "Ortodontista — autora de \"Clear Aligner Technique\"",
+    "bio": "Ortodontista certificada Invisalign desde 2000, com mais de 5000 casos tratados com alinhadores. Autora do livro de referência \"Clear Aligner Technique\" (Quintessence Publishing, 1ª ed. 2018; 2ª ed. 2025). Os protocolos associados são sínteses transformadas e condensadas das técnicas descritas no livro — seleção de casos, planeamento ClinCheck, e tratamento por tipo de maloclusão."
+  }
+]

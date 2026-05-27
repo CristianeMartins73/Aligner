@@ -1,0 +1,101 @@
+[
+  {
+    "id": "r1",
+    "title": "Biomechanics with Aligners: Attachments, Protocols, Features",
+    "authors": "Susana Palma",
+    "year": 2024,
+    "type": "book",
+    "notes": "Livro de referência da Dra. Palma sobre biomecânica com alinhadores.",
+    "link": ""
+  },
+  {
+    "id": "r2",
+    "title": "Aligners Technique in Orthodontics",
+    "authors": "Susana Palma (co-autora)",
+    "year": 2021,
+    "type": "book",
+    "notes": "Traduzido para 4 idiomas.",
+    "link": ""
+  },
+  {
+    "id": "r3",
+    "title": "La complexité du système masticatoire",
+    "authors": "Reynon",
+    "year": 0,
+    "type": "book",
+    "notes": "Conceito de self-organization mode da oclusão. Crítica ao Dr. Ma Navara.",
+    "link": ""
+  },
+  {
+    "id": "r4",
+    "title": "Posturologia e oclusão — artigos do autor",
+    "authors": "Olmos",
+    "year": 2007,
+    "type": "article",
+    "notes": "Demonstração da interrelação postura ↔ oclusão.",
+    "link": ""
+  },
+  {
+    "id": "r5",
+    "title": "Livros italianos — Le Dan Hello Confaloni",
+    "authors": "Angelo Confaloni; Le Dan Hello",
+    "year": 0,
+    "type": "book",
+    "notes": "Livros de RNO em italiano. Imagens chave de exploração da dinâmica mandibular. Análise postural detalhada. Recomendado especialmente para falantes de português/espanhol.",
+    "link": ""
+  },
+  {
+    "id": "r6",
+    "title": "Estudos da Universidade de Torino sobre alinhadores e expansão",
+    "authors": "Universidade de Torino (vários)",
+    "year": 0,
+    "type": "article",
+    "notes": "Estudos comparativos alinhadores vs Hyrax. Limite descrito de 7-8 mm de expansão com material blando sem volcamiento, em pacientes até 8-9 anos.",
+    "link": ""
+  },
+  {
+    "id": "r7",
+    "title": "Artigo sobre limites de expansão com alinhadores",
+    "authors": "Arturo Vella",
+    "year": 0,
+    "type": "article",
+    "notes": "Indica que acima de 0,50 mm/alinhador o efeito de extrusão por mordisqueo de bubbles começa a comprometer a estabilidade.",
+    "link": ""
+  },
+  {
+    "id": "r8",
+    "title": "Curso Susana Palma — Ciudad Real",
+    "authors": "Susana Palma",
+    "year": 2026,
+    "type": "lecture",
+    "notes": "Residência Clínica: Biomecânica desde o tratamento precoce até casos adultos com Angel Aligner™. 5-6 fevereiro 2026.",
+    "link": ""
+  },
+  {
+    "id": "r9",
+    "title": "Mapa de Estudo — Livro Biomechanics with Aligners (26 capítulos)",
+    "authors": "Susana Palma",
+    "year": 2024,
+    "type": "book",
+    "notes": "Índice do livro resumido em 34 protocolos no ecossistema (prefixo \"Livro · Cap. X\"). Cap. 1 Posição inicial · 2 Características do tratamento · 3 Ferramentas comuns · 4 Sistema Angel · 5 Pacientes em crescimento · 6 Expansão em crianças · 7 Expansão dentição permanente · 8 Expansões assimétricas · 9 Overjet/rotação/tip · 10 Técnica Sandwich · 11 Curva de Spee · 12 Controlo vertical · 13 Mordida aberta · 14 Protocolo PIR · 15 12 passos Classe II · 16 Distalização superior A8 · 17 Mesialização inferior · 18 Classe II div.1 · 19 Classe II div.2 · 20 Distalização simultânea · 21 Classe II assimétrica · 22 Avanço mandibular MA · 23 Avanço A6 / Distalização Classe III · 24 Mesialização superior · 25 Classe III assimétrica · 26 Casos de extração.",
+    "link": ""
+  },
+  {
+    "id": "r10",
+    "title": "Attachment position and aligner fit (altura do attachment e retenção)",
+    "authors": "Jones et al.",
+    "year": 2009,
+    "type": "article",
+    "notes": "JCO. Quanto mais próximo o attachment está do bordo incisal, melhor a adaptação e o ajuste do alinhador. Base do princípio de retenção por altura do attachment.",
+    "link": ""
+  },
+  {
+    "id": "r11",
+    "title": "Maturação vertebral cervical (método CVM) e timing de tratamento",
+    "authors": "Baccetti, Franchi, McNamara; Ruf & Pancherz",
+    "year": 0,
+    "type": "article",
+    "notes": "Método CVM (estádios CS1-CS6) para determinar o pico de crescimento. Suporta o timing do avanço mandibular. Inclui estudos dos efeitos dentoesqueléticos do aparelho Herbst em jovens adultos.",
+    "link": ""
+  }
+]

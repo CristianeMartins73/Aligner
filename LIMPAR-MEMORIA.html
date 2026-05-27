@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RC360° Aligner Studio — Limpar Memória</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #EAE5DB;
+    --surface: #FFFFFF;
+    --primary: #C8A96E;
+    --primary-dark: #1A1208;
+    --primary-light: #EFE7D7;
+    --accent: #D4735A;
+    --text: #1A1208;
+    --text-muted: #8A7B62;
+    --border: #DBD1BE;
+    --success: #5F7A55;
+    --danger: #BF4A2E;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    background: var(--bg); color: var(--text);
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    padding: 2rem;
+    line-height: 1.55;
+  }
+  h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; }
+  .wrap {
+    max-width: 640px; width: 100%;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--primary);
+    border-radius: 12px;
+    padding: 2rem 2.2rem;
+    box-shadow: 0 10px 40px rgba(26,18,8,0.12);
+  }
+  .label {
+    font-size: 0.74rem; color: var(--primary);
+    letter-spacing: 0.14em; text-transform: uppercase;
+    font-weight: 600; margin-bottom: 0.3rem;
+  }
+  h1 {
+    margin: 0 0 0.6rem;
+    color: var(--primary-dark);
+    font-size: 1.8rem;
+  }
+  h1 .accent { color: var(--primary); font-style: italic; }
+  p { color: var(--text); margin: 0.6rem 0; }
+  .lead { color: var(--text-muted); font-size: 0.95rem; }
+
+  .status-box {
+    background: var(--primary-light);
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin: 1.5rem 0;
+    font-size: 0.9rem;
+  }
+  .status-box h3 {
+    margin: 0 0 0.5rem;
+    color: var(--primary-dark);
+    font-size: 1rem;
+  }
+  .status-box .stat {
+    display: flex; justify-content: space-between;
+    padding: 0.3rem 0;
+    border-bottom: 1px dashed rgba(26,18,8,0.1);
+  }
+  .status-box .stat:last-child { border-bottom: 0; }
+  .status-box .stat-label { color: var(--text-muted); }
+  .status-box .stat-value { font-weight: 600; color: var(--primary-dark); }
+  .status-box .stat-value.warn { color: var(--accent); }
+  .status-box .stat-value.danger { color: var(--danger); }
+
+  .action {
+    margin: 1.5rem 0 0.6rem;
+  }
+  button {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    padding: 0.85rem 1.4rem;
+    border-radius: 8px;
+    font-family: inherit; font-size: 1rem; font-weight: 600;
+    cursor: pointer;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    transition: all 0.15s;
+  }
+  button:hover { border-color: var(--primary); }
+  button.primary {
+    background: var(--primary-dark);
+    color: var(--bg);
+    border-color: var(--primary-dark);
+  }
+  button.primary:hover {
+    background: var(--primary);
+    color: var(--primary-dark);
+    border-color: var(--primary);
+  }
+  button.danger {
+    background: transparent;
+    color: var(--danger);
+    border-color: var(--danger);
+  }
+  button.danger:hover {
+    background: var(--danger);
+    color: white;
+  }
+
+  .info {
+    background: rgba(95,122,85,0.08);
+    border-left: 3px solid var(--success);
+    padding: 0.8rem 1rem;
+    border-radius: 0 6px 6px 0;
+    margin: 1rem 0;
+    font-size: 0.88rem;
+  }
+  .info strong { color: var(--success); }
+
+  .warning {
+    background: rgba(212,115,90,0.08);
+    border-left: 3px solid var(--accent);
+    padding: 0.8rem 1rem;
+    border-radius: 0 6px 6px 0;
+    margin: 1rem 0;
+    font-size: 0.88rem;
+  }
+
+  .open-studio {
+    display: block;
+    text-align: center;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+  }
+  .open-studio a {
+    color: var(--primary-dark);
+    text-decoration: none;
+    border-bottom: 1px solid var(--primary);
+    font-weight: 500;
+  }
+
+  .result {
+    margin-top: 1.2rem;
+    padding: 1rem 1.2rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    display: none;
+  }
+  .result.show { display: block; }
+  .result.success {
+    background: rgba(95,122,85,0.12);
+    color: var(--success);
+    border: 1px solid var(--success);
+  }
+  .result.error {
+    background: rgba(191,74,46,0.12);
+    color: var(--danger);
+    border: 1px solid var(--danger);
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="label">RC360° · Ferramenta de Reparação</div>
+  <h1>Limpar memória<span class="accent">.</span></h1>
+  <p class="lead">Use esta página se aparecer o erro <em>"The quota has been exceeded"</em> ao guardar uma ficha no Aligner Studio.</p>
+
+  <div class="status-box">
+    <h3>📊 Estado atual da memória</h3>
+    <div id="status">A verificar…</div>
+  </div>
+
+  <div class="info">
+    <strong>O que esta limpeza faz:</strong> remove os <em>metadados</em> das fichas que estão no <code>localStorage</code> (que ficou cheio). As <strong>imagens</strong> que já foram para o IndexedDB <strong>NÃO são apagadas</strong> — ficam guardadas para futura recuperação.
+  </div>
+
+  <div class="action">
+    <button class="primary" onclick="cleanMetadata()">🧹 Limpar metadados (recomendado)</button>
+    <button class="danger" onclick="cleanEverything()" style="margin-left:0.5rem;">⚠️ Limpar TUDO (nuclear)</button>
+  </div>
+
+  <div class="warning" style="display:none;" id="warnNuclear">
+    A opção "Limpar TUDO" apaga também as imagens em IndexedDB. Use só em último recurso.
+  </div>
+
+  <div class="result" id="result"></div>
+
+  <div class="open-studio">
+    <a href="RC360-Aligner-Studio.html">→ Voltar ao RC360° Aligner Studio</a>
+  </div>
+</div>
+
+<script>
+function fmtBytes(b) {
+  if (b < 1024) return b + ' B';
+  if (b < 1024*1024) return (b/1024).toFixed(1) + ' KB';
+  return (b/(1024*1024)).toFixed(2) + ' MB';
+}
+
+function updateStatus() {
+  const sEl = document.getElementById('status');
+  let html = '';
+  try {
+    // localStorage total + chave do Studio
+    let totalBytes = 0;
+    let studioBytes = 0;
+    let totalKeys = 0;
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      const v = localStorage.getItem(k) || '';
+      const bytes = (k.length + v.length) * 2; // UTF-16
+      totalBytes += bytes;
+      totalKeys++;
+      if (k === 'rc360_aligner_studio_v1') studioBytes = bytes;
+    }
+    const studioStr = localStorage.getItem('rc360_aligner_studio_v1') || '';
+    let fichas = 0;
+    try {
+      const s = JSON.parse(studioStr || '{}');
+      fichas = (s.cases || []).length;
+    } catch(e) {}
+
+    const used = totalBytes;
+    const usedPct = Math.min(100, Math.round(used / (5*1024*1024) * 100));
+    const warnClass = usedPct > 80 ? 'danger' : (usedPct > 50 ? 'warn' : '');
+
+    html += '<div class="stat"><span class="stat-label">localStorage usado</span><span class="stat-value ' + warnClass + '">' + fmtBytes(used) + ' (~' + usedPct + '%)</span></div>';
+    html += '<div class="stat"><span class="stat-label">Chave do Studio</span><span class="stat-value">' + fmtBytes(studioBytes) + '</span></div>';
+    html += '<div class="stat"><span class="stat-label">Total de chaves</span><span class="stat-value">' + totalKeys + '</span></div>';
+    html += '<div class="stat"><span class="stat-label">Fichas guardadas</span><span class="stat-value">' + fichas + '</span></div>';
+
+    sEl.innerHTML = html;
+
+    // IndexedDB info (async)
+    if (window.indexedDB) {
+      const req = indexedDB.open('rc360_studio_v1', 1);
+      req.onsuccess = function() {
+        const db = req.result;
+        if (!db.objectStoreNames.contains('images')) {
+          sEl.innerHTML += '<div class="stat"><span class="stat-label">Imagens em IndexedDB</span><span class="stat-value">— (sem store ainda)</span></div>';
+          db.close();
+          return;
+        }
+        const tx = db.transaction('images', 'readonly');
+        const countReq = tx.objectStore('images').count();
+        countReq.onsuccess = function() {
+          sEl.innerHTML += '<div class="stat"><span class="stat-label">Imagens em IndexedDB</span><span class="stat-value">' + countReq.result + '</span></div>';
+          db.close();
+        };
+      };
+      req.onerror = function() {
+        sEl.innerHTML += '<div class="stat"><span class="stat-label">IndexedDB</span><span class="stat-value">indisponível</span></div>';
+      };
+    }
+  } catch(e) {
+    sEl.innerHTML = '<div class="stat"><span class="stat-label">Erro</span><span class="stat-value danger">' + e.message + '</span></div>';
+  }
+}
+
+function showResult(msg, ok) {
+  const r = document.getElementById('result');
+  r.className = 'result show ' + (ok ? 'success' : 'error');
+  r.innerHTML = msg;
+}
+
+function cleanMetadata() {
+  if (!confirm('Limpar os metadados das fichas no localStorage?\n\nAs imagens em IndexedDB NÃO serão apagadas.')) return;
+  try {
+    const before = localStorage.getItem('rc360_aligner_studio_v1') || '';
+    localStorage.removeItem('rc360_aligner_studio_v1');
+    showResult('✅ Metadados das fichas limpos (' + fmtBytes(before.length * 2) + ' libertados).<br><br>' +
+      '<a href="RC360-Aligner-Studio.html" style="color:inherit;font-weight:600;">→ Abrir o RC360° Aligner Studio agora</a>', true);
+    setTimeout(updateStatus, 200);
+  } catch(e) {
+    showResult('❌ Erro: ' + e.message, false);
+  }
+}
+
+function cleanEverything() {
+  document.getElementById('warnNuclear').style.display = 'block';
+  if (!confirm('⚠️ ATENÇÃO\n\nIsto apaga TUDO:\n• Metadados das fichas (localStorage)\n• Imagens (IndexedDB)\n• Tags clínicas e notas\n\nNão é reversível. Tem a certeza?')) return;
+  if (!confirm('Última confirmação. Apagar tudo agora?')) return;
+  try {
+    // Limpar localStorage do Studio
+    localStorage.removeItem('rc360_aligner_studio_v1');
+    localStorage.removeItem('rc360_clinical');
+    // Limpar todas as chaves rc360_notes_*
+    for (let i = localStorage.length - 1; i >= 0; i--) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith('rc360_')) localStorage.removeItem(k);
+    }
+    // Limpar IndexedDB
+    if (window.indexedDB) {
+      const delReq = indexedDB.deleteDatabase('rc360_studio_v1');
+      delReq.onsuccess = function() {
+        showResult('✅ Tudo limpo: localStorage + IndexedDB.<br><br><a href="RC360-Aligner-Studio.html" style="color:inherit;font-weight:600;">→ Abrir o RC360° Aligner Studio agora</a>', true);
+        setTimeout(updateStatus, 300);
+      };
+      delReq.onerror = function() {
+        showResult('✅ localStorage limpo. IndexedDB pode precisar de recarregar a página.', true);
+      };
+    } else {
+      showResult('✅ localStorage limpo.', true);
+    }
+  } catch(e) {
+    showResult('❌ Erro: ' + e.message, false);
+  }
+}
+
+updateStatus();
+</script>
+</body>
+</html>

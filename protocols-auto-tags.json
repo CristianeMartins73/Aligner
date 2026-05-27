@@ -1,0 +1,1004 @@
+{
+  "L10": {
+    "sagital": [
+      "Classe I",
+      "Classe II div.1",
+      "Classe II div.2",
+      "Classe III"
+    ],
+    "transversal": [
+      "Compressão maxilar",
+      "Cruzada posterior unilateral"
+    ],
+    "vertical": [
+      "Mordida aberta anterior"
+    ],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "t1": {
+    "sagital": [
+      "Classe I",
+      "Classe II div.1",
+      "Classe III"
+    ],
+    "transversal": [],
+    "vertical": [
+      "Mordida aberta anterior",
+      "Mordida profunda"
+    ],
+    "facial": [],
+    "dental": [
+      "Apinhamento ligeiro",
+      "Diastemas / espaçamento"
+    ],
+    "idade": []
+  },
+  "e3": {
+    "sagital": [
+      "Classe I",
+      "Classe II div.1",
+      "Classe III"
+    ],
+    "transversal": [
+      "Mordida cruzada anterior"
+    ],
+    "vertical": [
+      "Mordida aberta anterior"
+    ],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "t8": {
+    "sagital": [
+      "Classe II div.1",
+      "Classe III"
+    ],
+    "transversal": [
+      "Compressão maxilar",
+      "Mordida cruzada anterior"
+    ],
+    "vertical": [
+      "Mordida aberta anterior"
+    ],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "t10": {
+    "sagital": [
+      "Classe I",
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [
+      "Mordida aberta anterior",
+      "Mordida profunda"
+    ],
+    "facial": [],
+    "dental": [
+      "Apinhamento ligeiro"
+    ],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "p7": {
+    "sagital": [
+      "Classe II div.1",
+      "Classe III"
+    ],
+    "transversal": [
+      "Compressão maxilar",
+      "Mordida cruzada anterior"
+    ],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "p9": {
+    "sagital": [
+      "Classe I",
+      "Classe II div.1",
+      "Classe III"
+    ],
+    "transversal": [
+      "Compressão maxilar"
+    ],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "p10": {
+    "sagital": [],
+    "transversal": [
+      "Compressão maxilar",
+      "Cruzada posterior bilateral"
+    ],
+    "vertical": [
+      "Mordida aberta anterior"
+    ],
+    "facial": [],
+    "dental": [
+      "Diastemas / espaçamento"
+    ],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "L13": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [
+      "Compressão maxilar"
+    ],
+    "vertical": [],
+    "facial": [],
+    "dental": [
+      "Diastemas / espaçamento"
+    ],
+    "idade": [
+      "Mista",
+      "Permanente jovem"
+    ]
+  },
+  "L16": {
+    "sagital": [
+      "Classe I",
+      "Classe II div.1"
+    ],
+    "transversal": [
+      "Compressão maxilar"
+    ],
+    "vertical": [
+      "Mordida aberta anterior"
+    ],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "L18": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [
+      "Mordida aberta anterior",
+      "Mordida aberta posterior",
+      "Mordida profunda"
+    ],
+    "facial": [
+      "Braquifacial"
+    ],
+    "dental": [],
+    "idade": []
+  },
+  "t6": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [
+      "Mordida aberta anterior",
+      "Mordida aberta posterior",
+      "Mordida profunda"
+    ],
+    "facial": [],
+    "dental": [
+      "Diastemas / espaçamento"
+    ],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "t11": {
+    "sagital": [
+      "Classe II div.1",
+      "Classe III"
+    ],
+    "transversal": [
+      "Compressão maxilar"
+    ],
+    "vertical": [
+      "Mordida aberta anterior"
+    ],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "p6": {
+    "sagital": [
+      "Classe II div.1",
+      "Classe II div.2"
+    ],
+    "transversal": [
+      "Compressão maxilar"
+    ],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "p8": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [
+      "Compressão maxilar",
+      "Cruzada posterior unilateral"
+    ],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "L11": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [
+      "Compressão maxilar",
+      "Cruzada posterior unilateral"
+    ],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "L12": {
+    "sagital": [
+      "Classe I",
+      "Classe II div.1",
+      "Classe II div.2"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "L24": {
+    "sagital": [
+      "Classe I",
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [
+      "Diastemas / espaçamento"
+    ],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "L26": {
+    "sagital": [
+      "Classe I",
+      "Classe II div.1",
+      "Classe II div.2"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [
+      "Diastemas / espaçamento"
+    ],
+    "idade": []
+  },
+  "L31": {
+    "sagital": [
+      "Classe I",
+      "Classe II div.1",
+      "Classe III"
+    ],
+    "transversal": [],
+    "vertical": [
+      "Mordida aberta anterior"
+    ],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "e10": {
+    "sagital": [],
+    "transversal": [
+      "Compressão maxilar",
+      "Mordida cruzada anterior"
+    ],
+    "vertical": [],
+    "facial": [],
+    "dental": [
+      "Apinhamento ligeiro"
+    ],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "p5": {
+    "sagital": [],
+    "transversal": [
+      "Compressão maxilar"
+    ],
+    "vertical": [
+      "Mordida aberta posterior"
+    ],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "p17": {
+    "sagital": [
+      "Classe II div.1",
+      "Classe III"
+    ],
+    "transversal": [
+      "Mordida cruzada anterior"
+    ],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "p19": {
+    "sagital": [
+      "Classe II div.1",
+      "Classe III"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "L9": {
+    "sagital": [
+      "Classe II div.1",
+      "Classe III"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "L23": {
+    "sagital": [
+      "Classe II div.1",
+      "Classe III"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "L27": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [
+      "Dolicofacial"
+    ],
+    "dental": [],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "L29": {
+    "sagital": [
+      "Classe I",
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "L30": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista",
+      "Permanente jovem"
+    ]
+  },
+  "L33": {
+    "sagital": [
+      "Classe I",
+      "Classe II div.1",
+      "Classe III"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "e1": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [
+      "Apinhamento ligeiro"
+    ],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "e4": {
+    "sagital": [],
+    "transversal": [
+      "Compressão maxilar",
+      "Cruzada posterior bilateral"
+    ],
+    "vertical": [],
+    "facial": [],
+    "dental": [
+      "Apinhamento ligeiro"
+    ],
+    "idade": []
+  },
+  "e5": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [
+      "Mordida aberta anterior",
+      "Mordida profunda"
+    ],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "e6": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [
+      "Mordida profunda"
+    ],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "t3": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [
+      "Mordida aberta anterior",
+      "Mordida aberta posterior",
+      "Mordida profunda"
+    ],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "t4": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [
+      "Mordida profunda"
+    ],
+    "facial": [],
+    "dental": [
+      "Apinhamento ligeiro"
+    ],
+    "idade": []
+  },
+  "t9": {
+    "sagital": [
+      "Classe I"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [
+      "Apinhamento ligeiro"
+    ],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "t12": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [
+      "Mordida aberta anterior"
+    ],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "p3": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [
+      "Mordida profunda"
+    ],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "p4": {
+    "sagital": [],
+    "transversal": [
+      "Cruzada posterior unilateral"
+    ],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Decídua"
+    ]
+  },
+  "p12": {
+    "sagital": [
+      "Classe II div.1",
+      "Classe III"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "p21": {
+    "sagital": [],
+    "transversal": [
+      "Cruzada posterior bilateral"
+    ],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "p22": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "L5": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "L14": {
+    "sagital": [],
+    "transversal": [
+      "Compressão maxilar",
+      "Cruzada posterior unilateral"
+    ],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "L15": {
+    "sagital": [
+      "Classe I",
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "L17": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [
+      "Mordida profunda"
+    ],
+    "facial": [
+      "Braquifacial"
+    ],
+    "dental": [],
+    "idade": []
+  },
+  "L19": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [
+      "Mordida aberta anterior",
+      "Mordida profunda"
+    ],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "L20": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [
+      "Mordida profunda"
+    ],
+    "facial": [],
+    "dental": [
+      "Diastemas / espaçamento"
+    ],
+    "idade": []
+  },
+  "L21": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [
+      "Mordida profunda"
+    ],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "L32": {
+    "sagital": [
+      "Classe II div.1",
+      "Classe III"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "L34": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "e2": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "e8": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [
+      "Apinhamento ligeiro",
+      "Apinhamento severo"
+    ],
+    "idade": []
+  },
+  "e9": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [
+      "Mordida aberta anterior"
+    ],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "e11": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista",
+      "Permanente jovem"
+    ]
+  },
+  "e12": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "t2": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [
+      "Mordida profunda"
+    ],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "t5": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [
+      "Mordida profunda"
+    ],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "t7": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "p13": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "p16": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "p18": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Mista"
+    ]
+  },
+  "L1": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "L7": {
+    "sagital": [
+      "Classe II div.2"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "L22": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": [
+      "Adulto"
+    ]
+  },
+  "L25": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "L28": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "e7": {
+    "sagital": [
+      "Classe II div.1"
+    ],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "p1": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "p2": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "p11": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "p14": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "p15": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "p20": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "L2": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "L3": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "L4": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "L6": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  },
+  "L8": {
+    "sagital": [],
+    "transversal": [],
+    "vertical": [],
+    "facial": [],
+    "dental": [],
+    "idade": []
+  }
+}

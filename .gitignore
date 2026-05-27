@@ -1,0 +1,6 @@
+.DS_Store
+._*
+.vscode/
+.idea/
+*.log
+RC360-Aligner-Studio.v*.html
